@@ -13,7 +13,7 @@
 
 ## What I'm Working On
 
-- **[Yuji](https://github.com/Forge-NU/fall-26-sw-team-2)**: A social travel app I'm building with a team at Forge, where travelers share day-by-day itineraries and rated experiences so others can discover where to go and what to do. Recommendations are based on your taste and community, not just who you already follow, and it's built with Expo (React Native), NestJS and AWS.
+- **[Yuji](https://github.com/Forge-NU/fall-26-sw-team-2)**: A social travel app I'm building with a team at Forge, where travelers share day-by-day itineraries and rated experiences so others can discover where to go and what to do. Recommendations are based on your taste and community, not just who you already follow.
 
 ## Projects
 
